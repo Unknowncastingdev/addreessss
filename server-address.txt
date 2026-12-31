@@ -1,2 +1,2 @@
-# Unknown's Anti Cheat - current server address (auto-updated by start.sh; do not edit).
-https://pollution-fleece-live-bacterial.trycloudflare.com
+# Unknown's Anti Cheat - current server address (auto-updated by start.bat; do not edit).
+https://julian-warranty-newark-hardwood.trycloudflare.com
