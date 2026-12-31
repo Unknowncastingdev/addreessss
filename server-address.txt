@@ -1,3 +1,2 @@
-# Unknown's Anti Cheat - current server address.
-# start.bat rewrites the line below automatically every run. Do not edit by hand.
-https://not-started-yet.invalid
+# Unknown's Anti Cheat - current server address (auto-updated by start.bat; do not edit).
+https://pollution-fleece-live-bacterial.trycloudflare.com
